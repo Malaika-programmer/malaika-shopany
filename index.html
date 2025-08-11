@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopANy - Your One-Stop Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+        <section class="home" id="home">
+            <div class="content-left">
+                <h1>Find Anything, Buy Everything.</h1>
+                <p>Welcome to ShopANy, your ultimate online destination. Discover a vast selection of top-quality products, from cutting-edge electronics to the latest trends in fashion.</p>
+                <div class="button-group">
+                    <a href="tel:+923001234567" class="btn btn-primary"><i class="fas fa-phone"></i> Help Line</a>
+                    <a href="pages/about.html" class="btn btn-secondary"><i class="fas fa-info-circle"></i> About Us</a>
+                </div>
+            </div>
+            <div class="content-right">
+                <img src="assets/images/logoo.png" alt="ShopANy Abstract Globe" class="home-image">
+            </div>
+        </section>
+
+        <section id="categories">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <a href="pages/mobiles.html" class="category-card">
+                    <img src="assets/images/iphone.jpeg" alt="Mobile Phones">
+                    <div class="category-card-overlay">
+                        <h3>Mobile Phones</h3>
+                    </div>
+                </a>
+                <a href="#" class="category-card">
+                    <img src="assets/images/laptop.jpeg" alt="Laptops">
+                    <div class="category-card-overlay">
+                        <h3>Laptops</h3>
+                    </div>
+                </a>
+                <a href="#" class="category-card">
+                    <img src="assets/images/headphone.jpeg" alt="Accessories">
+                    <div class="category-card-overlay">
+                        <h3>Accessories</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="products">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="product-grid" id="cardContainer">
+                </div>
+        </section>
+
+        <section id="video-feature">
+            <h2 class="section-title">Latest Videos</h2>
+            <div class="video-feature-container" id="video-feature-container">
+                </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-form-container">
+                <p style="text-align: center; margin-bottom: 20px;">Have a question? Fill out the form below to get in touch.</p>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="add-to-cart-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="js/products-db.js"></script>
+    <script src="js/videos-db.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
